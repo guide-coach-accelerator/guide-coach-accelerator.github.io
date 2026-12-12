@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <title>Как подготовиться к жёсткому разговору за 20 минут</title>
+
+  <!-- Favicons & Touch Icons (Полный комплект) -->
+  <link rel="icon" href="/8_icons/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/8_icons/favicon.svg" type="image/svg+xml">
+
+  <!-- Фирменный цвет темы -->
+  <meta name="theme-color" content="#8B0000">
+
+  <!-- Шрифты -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Open Graph для превью в Telegram и мессенджерах -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Как подготовиться к жёсткому разговору за 20 минут">
+<meta property="og:description" content="Пошаговый алгоритм и чек-лист для сложных переговоров. Забирайте материал.">
+<meta property="og:image" content="https://guide-coach-accelerator.pages.dev/9_banner/1_banner_guide.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Как подготовиться к жёсткому разговору за 20 минут">
+<meta name="twitter:description" content="Пошаговый алгоритм и чек-лист для сложных переговоров.">
+<meta name="twitter:image" content="https://guide-coach-accelerator.pages.dev/9_banner/1_banner_guide.jpg">
+
+<!-- Стили -->
+<link rel="stylesheet" href="./styles.css">
+
+<!-- Скрипт Telegram WebApp API -->
+  <script src="https://telegram.org/js/telegram-web-app.js" defer></script>
+  
+</head>
+<body>
+
+<div class="guide-container">
+
+  <!-- Верхняя строка: переводчик + тема, ниже подпись автора -->
+  <div class="header-top-row">
+    <div class="header-controls">
+      <div class="gtranslate_wrapper" dir="ltr"></div>
+      <button id="themeToggleBtn" class="theme-toggle-btn" title="Сменить тему">🌙</button>
+    </div>
+    <div class="author-badge-top">
+      <span></span> АННА СТАВИЦКАЯ - EXECUTIVE И ТЕНЕВОЙ КОУЧ МСС ICF
+    </div>
+  </div>
+
+  <!-- Обложка с динамической сменой фото -->
+  <div class="expert-banner-large">
+    <img id="expertBannerImg" src="/9_banner/1_banner_guide.jpg" alt="Анна Ставицкая" class="expert-banner-img">
+    <div class="expert-banner-overlay"></div>
+    <div class="guide-badge">PDF • 4.2 MB</div>
+  </div>
+
+  <!-- Заголовок -->
+  <h2 class="form-title">Как подготовиться к жёсткому разговору<br><span>за 20 минут</span></h2>
+  <p class="form-subtitle">4 блока вопросов из матрицы переговоров для сложных ситуаций</p>
+
+  <!-- Список ситуаций в рамке -->
+  <div class="situations-box">
+    <div class="situations-title">Для каких ситуаций подходит:</div>
+    <ul class="guide-features">
+      <li>Изменение условий договора</li>
+      <li>Разговор с инвестором</li>
+      <li>Отказ клиенту</li>
+      <li>Конфликт с ключевым клиентом или сотрудником</li>
+      <li>Любой разговор, где высока цена ошибки</li>
+    </ul>
+  </div>
+
+  <!-- Кнопка -->
+  <a id="downloadBtn" href="/10_media/how_to_prepare_for_a_tough_conversation_in_20_minutes.pdf" target="_blank" rel="noopener noreferrer" class="download-action-btn">
+    <span class="btn-icon">📥</span>
+    <span class="btn-text">Скачать гайд PDF</span>
+  </a>
+
+  <!-- Подстрочник -->
+  <div class="form-footer-note">
+    <p>Материал откроется в новой вкладке или сохранится на ваше устройство.</p>
+  </div>
+
+</div>
+
+<!-- Скрипты -->
+  <script src="./script.js" defer></script>
+
+
+<script>
+window.gtranslateSettings = {
+    "default_language": "ru",
+    "native_language_names": true,
+    "detect_browser_language": true,
+    "wrapper_selector": ".gtranslate_wrapper",
+    "flag_size": 16,
+    "languages": [
+        "ru", "en", "de", "es", "fr", "it", "pt", "pl", "nl", "el",
+        "cs", "ro", "hu", "sv", "da", "fi", "no", "bg", "et", "lv",
+        "lt", "ga", "mt", "be", "zh-CN", "zh-TW", "ja", "ko", "tr",
+        "ar", "vi", "th", "id", "he", "kk", "uz", "hy", "ka"
+    ],
+    "switcher_horizontal_position": "inline",
+    "alt_flags": { "en": "usa", "pt": "brazil", "es": "argentina" },
+    "switcher_text_color": "#f7f7f7",
+    "switcher_arrow_color": "#A50000",
+    "switcher_border_color": "#161616",
+    "switcher_background_color": "#303030",
+    "switcher_background_shadow_color": "#474747",
+    "switcher_background_hover_color": "#3a3a3a",
+    "dropdown_text_color": "#eaeaea",
+    "dropdown_hover_color": "#748393",
+    "dropdown_background_color": "#474747"
+};
+
+(function () {
+    const ISRAEL_SVG = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 440"><rect width="660" height="440" fill="%23fff"/><rect y="55" width="660" height="55" fill="%230038b8"/><rect y="330" width="660" height="55" fill="%230038b8"/><g transform="translate(330,220) scale(4.5)"><polygon points="0,-17.32 15,8.66 -15,8.66" fill="none" stroke="%230038b8" stroke-width="2"/><polygon points="0,17.32 15,-8.66 -15,-8.66" fill="none" stroke="%230038b8" stroke-width="2"/></g></svg>';
+
+    let isUpdating = false;
+
+    function fitSwitcher() {
+        const wrap = document.querySelector('.gtranslate_wrapper');
+        if (!wrap) return;
+        const a = wrap.querySelector('.gt_selected a');
+        if (!a) return;
+        const span = a.querySelector('span') || a.querySelector('font');
+        if (!span) return;
+
+        const textW = span.scrollWidth || span.offsetWidth || 0;
+        if (!textW) return;
+
+        // флаг 16 + gap 6 + padding-left 7 + padding-right 26
+        const total = textW + 16 + 6 + 7 + 26;
+        const w = Math.max(96, Math.min(total, 175));
+
+        wrap.style.setProperty('width', w + 'px', 'important');
+        const sel = wrap.querySelector('.gt_selected');
+        if (sel) sel.style.setProperty('width', w + 'px', 'important');
+        a.style.setProperty('width', w + 'px', 'important');
+    }
+
+    function fixHeaderLayout() {
+        if (isUpdating) return;
+
+        document.querySelectorAll('.gtranslate_wrapper [title*="undefined"], .gtranslate_wrapper [title="he"], .gtranslate_wrapper [data-gt-lang="he"]').forEach(el => {
+            if (el.getAttribute('title')) el.setAttribute('title', 'עברית');
+        });
+
+        const aTag = document.querySelector('.gtranslate_wrapper .gt_selected a');
+        if (!aTag) return;
+
+        const text = (aTag.textContent || '').trim();
+        const img = aTag.querySelector('img');
+        const imgSrc = img ? (img.getAttribute('src') || '') : '';
+
+        // Только явные признаки бага GTranslate с ивритом.
+        const isHebrewActive = text.includes('undefined') ||
+                               text === 'he' ||
+                               text.includes('עברית') ||
+                               imgSrc.includes('undefined') ||
+                               document.cookie.includes('/he');
+
+        if (isHebrewActive) {
+            isUpdating = true;
+
+            if (aTag.getAttribute('title') && aTag.getAttribute('title').includes('undefined')) {
+                aTag.setAttribute('title', 'עברית');
+            }
+            if (img && img.getAttribute('src') !== ISRAEL_SVG) {
+                img.setAttribute('src', ISRAEL_SVG);
+            }
+            const span = aTag.querySelector('span') || aTag.querySelector('font');
+            if (span && span.textContent !== 'עברית') {
+                span.textContent = 'עברית';
+            } else if (!span) {
+                let textNode = Array.from(aTag.childNodes).find(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim().length > 0);
+                if (textNode && textNode.textContent.trim() !== 'עברית') textNode.textContent = ' עברית';
+            }
+            setTimeout(() => { isUpdating = false; }, 50);
+        }
+    }
+
+    function initTranslate() {
+        if (!document.querySelector('script[src*="dwf.js"]')) {
+            const gtScript = document.createElement('script');
+            gtScript.src = 'https://cdn.gtranslate.net/widgets/latest/dwf.js';
+            gtScript.defer = true;
+            document.body.appendChild(gtScript);
+        }
+
+        let scheduled = false;
+        const observer = new MutationObserver(() => {
+            if (!scheduled) {
+                scheduled = true;
+                requestAnimationFrame(() => {
+                    fixHeaderLayout();
+                    fitSwitcher();
+                    scheduled = false;
+                });
+            }
+        });
+        observer.observe(document.documentElement, {
+            attributes: true,
+            attributeFilter: ['dir', 'lang', 'title'],
+            childList: true,
+            subtree: true
+        });
+    }
+
+    if (document.readyState === 'loading') {
+        window.addEventListener('DOMContentLoaded', initTranslate);
+    } else {
+        initTranslate();
+    }
+})();
+</script>
+</body>
+</html>
